@@ -1,201 +1,494 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Carlos Eduardo Aucique-Perez - Plant Physiologist and Agricultural Researcher at the University of Florida.">
-  <title>Carlos Aucique | Plant Physiology & Agricultural Research</title>
-  <style>
-    :root {
-      --green: #173f35;
-      --navy: #234c72;
-      --light: #f3f7f4;
-      --text: #28352f;
-      --muted: #68766f;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      color: var(--text);
-      line-height: 1.7;
-      background: white;
-    }
-    header {
-      background: var(--green);
-      color: white;
-      padding: 65px 20px;
-      text-align: center;
-    }
-    header h1 { font-size: 38px; margin: 0 0 10px; }
-    header p { margin: 5px 0; }
-    nav {
-      background: white;
-      padding: 16px;
-      text-align: center;
-      position: sticky;
-      top: 0;
-      border-bottom: 1px solid #e5eae6;
-      z-index: 10;
-    }
-    nav a {
-      color: var(--green);
-      text-decoration: none;
-      margin: 0 12px;
-      font-weight: bold;
-      font-size: 14px;
-    }
-    main { max-width: 1050px; margin: auto; padding: 25px; }
-    section { padding: 40px 0; border-bottom: 1px solid #e8ede9; }
-    h2 { color: var(--green); font-size: 27px; }
-    .intro {
-      background: var(--light);
-      padding: 28px;
-      border-radius: 12px;
-    }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 18px;
-    }
-    .card {
-      padding: 22px;
-      background: var(--light);
-      border-radius: 10px;
-    }
-    .card h3 { color: var(--navy); margin-top: 0; }
-    a { color: var(--navy); }
-    .button {
-      display: inline-block;
-      background: var(--green);
-      color: white;
-      padding: 11px 20px;
-      border-radius: 6px;
-      text-decoration: none;
-      margin: 8px 5px 0 0;
-    }
-    footer {
-      background: var(--green);
-      color: white;
-      text-align: center;
-      padding: 28px;
-      margin-top: 35px;
-    }
-    @media(max-width: 600px) {
-      header h1 { font-size: 29px; }
-      nav a { display: inline-block; margin: 5px 8px; }
-      main { padding: 18px; }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Carlos Aucique-Perez | Plant Physiology & Agricultural Research</title>
+
+<meta name="description" content="Academic website of Carlos Eduardo Aucique-Perez, plant physiologist and agricultural researcher at the University of Florida.">
+
+<style>
+:root {
+  --green: #183f35;
+  --green2: #285b49;
+  --gold: #c6a66b;
+  --cream: #f6f7f2;
+  --ink: #25342e;
+  --muted: #68766e;
+  --white: #ffffff;
+}
+
+* { box-sizing: border-box; scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--ink);
+  line-height: 1.7;
+}
+
+a { color: inherit; }
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 7%;
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: 1px solid #e8ece8;
+}
+
+.logo {
+  color: var(--green);
+  font-weight: bold;
+  font-size: 19px;
+}
+
+.navlinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 23px;
+}
+
+.navlinks a {
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: bold;
+  color: var(--ink);
+}
+
+.navlinks a:hover { color: var(--green2); }
+
+.hero {
+  background: var(--green);
+  color: white;
+  padding: 95px 8%;
+  display: grid;
+  grid-template-columns: 1.6fr 0.8fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.eyebrow {
+  color: #d9c18e;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.hero h1 {
+  font-size: clamp(36px, 5vw, 58px);
+  line-height: 1.13;
+  margin: 20px 0;
+}
+
+.hero h2 {
+  font-size: 19px;
+  font-weight: normal;
+  color: #dce9e1;
+}
+
+.hero p {
+  color: #dce5df;
+  max-width: 650px;
+  font-size: 16px;
+}
+
+.hero-image {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  border: 5px solid rgba(255,255,255,.18);
+  background: var(--green2);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 65px;
+  font-weight: bold;
+  margin: auto;
+}
+
+.button {
+  display: inline-block;
+  padding: 12px 22px;
+  background: var(--gold);
+  color: #183f35;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 18px;
+  font-size: 14px;
+}
+
+.button:hover { opacity: .85; }
+
+.button-outline {
+  background: transparent;
+  border: 1px solid white;
+  color: white;
+  margin-left: 8px;
+}
+
+.container {
+  max-width: 1120px;
+  margin: auto;
+  padding: 75px 25px;
+}
+
+.section-label {
+  color: var(--green2);
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+h2.section-title {
+  color: var(--green);
+  font-size: 32px;
+  margin: 8px 0 25px;
+}
+
+.about {
+  background: var(--cream);
+}
+
+.about-text {
+  max-width: 850px;
+  font-size: 16px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+  margin-top: 35px;
+}
+
+.card {
+  background: white;
+  border: 1px solid #e6ebe6;
+  border-radius: 8px;
+  padding: 28px;
+  transition: transform .2s;
+}
+
+.card:hover { transform: translateY(-4px); }
+
+.card h3 {
+  color: var(--green);
+  margin-top: 0;
+  font-size: 19px;
+}
+
+.card p { color: var(--muted); font-size: 14px; }
+
+.number {
+  color: var(--gold);
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.projects { background: var(--cream); }
+
+.publication {
+  padding: 23px 0;
+  border-bottom: 1px solid #e3e9e4;
+}
+
+.publication h3 {
+  color: var(--green);
+  font-size: 17px;
+}
+
+.publication p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.profile-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.profile-links a {
+  border: 1px solid var(--green);
+  color: var(--green);
+  padding: 10px 17px;
+  text-decoration: none;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.profile-links a:hover {
+  background: var(--green);
+  color: white;
+}
+
+.contact {
+  background: var(--green);
+  color: white;
+}
+
+.contact h2 { color: white !important; }
+
+.contact p { color: #dce5df; }
+
+.contact a { color: #e4c98d; }
+
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #102e27;
+  color: #dce5df;
+  font-size: 13px;
+}
+
+@media(max-width: 750px) {
+  nav {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .navlinks { justify-content: center; gap: 13px; }
+  .hero {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding: 65px 7%;
+  }
+  .hero-image {
+    grid-row: 1;
+    width: 175px;
+    height: 175px;
+    font-size: 45px;
+  }
+  .grid { grid-template-columns: 1fr; }
+  .container { padding: 55px 22px; }
+  h2.section-title { font-size: 27px; }
+}
+</style>
 </head>
+
 <body>
 
-<header>
-  <h1>Carlos Eduardo Aucique-Perez</h1>
-  <p>Plant Physiologist | Agricultural Researcher</p>
-  <p>University of Florida | UF/IFAS</p>
-  <p>Plant Stress Physiology · Photosynthesis · Crop Resilience</p>
-</header>
-
 <nav>
-  <a href="#about">About</a>
-  <a href="#research">Research</a>
-  <a href="#projects">Projects</a>
-  <a href="#publications">Publications</a>
-  <a href="#contact">Contact</a>
+  <div class="logo">CARLOS AUCIQUE</div>
+  <div class="navlinks">
+    <a href="#about">ABOUT</a>
+    <a href="#research">RESEARCH</a>
+    <a href="#projects">PROJECTS</a>
+    <a href="#publications">PUBLICATIONS</a>
+    <a href="#contact">CONTACT</a>
+  </div>
 </nav>
 
-<main>
-  <section id="about">
-    <div class="intro">
-      <h2>Welcome</h2>
+<header class="hero">
+  <div>
+    <div class="eyebrow">Plant Physiology · Agricultural Research</div>
+
+    <h1>Carlos Eduardo<br>Aucique-Perez</h1>
+
+    <h2>Plant Physiologist | Agricultural Researcher</h2>
+
+    <p>
+      Exploring plant physiological responses to environmental stress
+      and developing innovative approaches to improve crop performance,
+      photosynthetic resilience, and agricultural sustainability.
+    </p>
+
+    <p>
+      Postdoctoral Associate<br>
+      Department of Horticultural Sciences<br>
+      University of Florida | UF/IFAS
+    </p>
+
+    <a class="button" href="#research">Explore my research</a>
+    <a class="button button-outline" href="#contact">Get in touch</a>
+  </div>
+
+  <div class="hero-image">CA</div>
+</header>
+
+<section class="about" id="about">
+  <div class="container">
+    <div class="section-label">Professional profile</div>
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about-text">
       <p>
-        Welcome to my professional academic website. I am an agricultural
-        researcher and plant physiologist with nearly 20 years of experience
-        in agricultural research. My work focuses on understanding plant
-        responses to environmental stresses and developing approaches
-        to improve crop performance and resilience.
+        I am an agricultural researcher and plant physiologist with
+        nearly 20 years of experience in agricultural research.
+        My academic background includes Agricultural Engineering,
+        an MSc in Plant Physiology, and a PhD in Plant Physiology.
       </p>
+
       <p>
-        I am currently a Postdoctoral Associate in the Department of
-        Horticultural Sciences at the University of Florida, UF/IFAS,
-        North Florida Research and Education Center, Quincy.
+        My research integrates plant physiology, biochemistry,
+        photosynthesis, and advanced phenotyping approaches to
+        understand plant responses to environmental challenges.
+      </p>
+
+      <p>
+        Currently, I am a Postdoctoral Associate in the Department
+        of Horticultural Sciences at the University of Florida,
+        UF/IFAS, North Florida Research and Education Center, Quincy.
       </p>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section id="research">
-    <h2>Research Interests</h2>
+<section id="research">
+  <div class="container">
+    <div class="section-label">Scientific interests</div>
+    <h2 class="section-title">Research Areas</h2>
+
     <div class="grid">
       <div class="card">
+        <div class="number">01</div>
         <h3>Plant Stress Physiology</h3>
-        <p>Physiological and biochemical responses of plants to environmental stress.</p>
+        <p>
+          Understanding physiological, biochemical, and metabolic
+          mechanisms involved in plant responses to environmental stress.
+        </p>
       </div>
+
       <div class="card">
-        <h3>Citrus Physiology</h3>
-        <p>Understanding citrus responses to subzero temperatures and environmental challenges.</p>
+        <div class="number">02</div>
+        <h3>Citrus Freezing Resilience</h3>
+        <p>
+          Investigating scion-dependent variation in citrus responses
+          to subzero temperatures and the physiological mechanisms
+          associated with freezing resilience.
+        </p>
       </div>
+
       <div class="card">
-        <h3>Biostimulants</h3>
-        <p>Investigating silicon, proline, amino acids and other compounds for crop resilience.</p>
+        <div class="number">03</div>
+        <h3>Biostimulants and Crop Resilience</h3>
+        <p>
+          Evaluating silicon, proline, amino acids, and other
+          biostimulant strategies to improve plant performance.
+        </p>
       </div>
+
       <div class="card">
-        <h3>Photosynthesis & Phenotyping</h3>
-        <p>Chlorophyll fluorescence, optical sensing and high-throughput plant phenotyping.</p>
+        <div class="number">04</div>
+        <h3>Photosynthesis and Phenotyping</h3>
+        <p>
+          Applying chlorophyll fluorescence, optical sensing,
+          multispectral imaging, and high-throughput phenotyping
+          to characterize plant performance.
+        </p>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section id="projects">
-    <h2>Research Projects</h2>
+<section class="projects" id="projects">
+  <div class="container">
+    <div class="section-label">Current scientific activities</div>
+    <h2 class="section-title">Research Projects</h2>
+
     <div class="grid">
       <div class="card">
         <h3>Citrus Freezing Resilience</h3>
-        <p>Investigating physiological variation in citrus responses to subzero temperatures.</p>
+        <p>
+          Physiological characterization of citrus selections
+          under controlled subzero temperature conditions.
+        </p>
       </div>
+
       <div class="card">
-        <h3>Biostimulant Applications</h3>
-        <p>Evaluating biostimulant strategies to improve plant physiological performance.</p>
+        <h3>Proline and Trehalose Applications</h3>
+        <p>
+          Exploring biostimulant applications and their effects
+          on citrus physiological performance.
+        </p>
       </div>
+
       <div class="card">
-        <h3>Crop Stress Physiology</h3>
-        <p>Integrating physiological, biochemical and phenotyping approaches in agricultural research.</p>
+        <h3>Advanced Plant Phenotyping</h3>
+        <p>
+          Integrating physiological measurements and imaging
+          technologies for crop characterization.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Plant Stress Research</h3>
+        <p>
+          Integrating physiological and biochemical approaches
+          to understand plant responses to environmental challenges.
+        </p>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section id="publications">
-    <h2>Scientific Publications</h2>
+<section id="publications">
+  <div class="container">
+    <div class="section-label">Scientific contributions</div>
+    <h2 class="section-title">Publications</h2>
+
     <p>
       My scientific contributions include peer-reviewed publications
-      and book chapters in plant physiology, agricultural research
+      and book chapters in plant physiology, agricultural research,
       and plant stress responses.
     </p>
-    <p>
-      Explore my scientific publications and research contributions
-      through my academic profiles:
-    </p>
-    <a class="button" href="https://scholar.google.com/" target="_blank">Google Scholar</a>
-    <a class="button" href="https://orcid.org/" target="_blank">ORCID</a>
-    <a class="button" href="https://www.researchgate.net/" target="_blank">ResearchGate</a>
-  </section>
 
-  <section id="contact">
-    <h2>Contact</h2>
+    <p>
+      Explore my scientific publications and academic contributions
+      through the following research platforms.
+    </p>
+
+    <div class="profile-links">
+      <a href="https://scholar.google.com/" target="_blank" rel="noopener">Google Scholar</a>
+      <a href="https://orcid.org/" target="_blank" rel="noopener">ORCID</a>
+      <a href="https://www.researchgate.net/" target="_blank" rel="noopener">ResearchGate</a>
+      <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="section-label">Professional connections</div>
+    <h2 class="section-title">Let's Connect</h2>
+
+    <p>
+      I welcome scientific discussions, research collaborations,
+      and opportunities for academic exchange.
+    </p>
+
     <p>
       Department of Horticultural Sciences<br>
-      University of Florida, UF/IFAS<br>
+      University of Florida | UF/IFAS<br>
       North Florida Research and Education Center<br>
       Quincy, Florida, USA
     </p>
-    <p>For research collaborations and scientific inquiries, please contact me through my professional academic profiles.</p>
-  </section>
-</main>
+
+    <p>
+      Academic website:
+      <a href="https://carlosaucigue.github.io/">
+        carlosaucigue.github.io
+      </a>
+    </p>
+  </div>
+</section>
 
 <footer>
   <p>© 2026 Carlos Eduardo Aucique-Perez</p>
-  <p>Plant Physiology & Agricultural Research</p>
+  <p>Plant Physiology | Agricultural Research | Crop Resilience</p>
 </footer>
 
 </body>
